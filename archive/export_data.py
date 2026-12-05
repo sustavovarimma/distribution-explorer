@@ -1,6 +1,6 @@
 import psycopg2
 import csv
-from config import DB_CONFIG
+from archive.config import DB_CONFIG
 
 
 def export_to_csv():

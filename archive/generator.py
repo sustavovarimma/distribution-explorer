@@ -3,7 +3,7 @@ import os
 import random
 import string
 import logging
-from config import SHOPS_COUNT, CASH_REGISTERS_PER_SHOP, RECORDS_PER_FILE, PRODUCTS, DATA_DIR
+from archive.config import SHOPS_COUNT, CASH_REGISTERS_PER_SHOP, RECORDS_PER_FILE, PRODUCTS, DATA_DIR
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 

@@ -3,8 +3,8 @@ import csv
 import re
 from datetime import datetime
 import logging
-from config import DATA_DIR
-from db_manager import DatabaseManager
+from archive.config import DATA_DIR
+from archive.db_manager import DatabaseManager
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 

@@ -1,8 +1,7 @@
 import psycopg2
 from psycopg2.extras import execute_batch
-from datetime import datetime
 import logging
-from config import DB_CONFIG
+from archive.config import DB_CONFIG
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 

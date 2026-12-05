@@ -347,7 +347,7 @@ python-dotenv==1.0.0
     }
 
     # Создаем папку data, если её нет
-    os.makedirs('data', exist_ok=True)
+    os.makedirs('../data', exist_ok=True)
 
     # Записываем файлы
     for filename, content in files_content.items():
